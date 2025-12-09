@@ -1,0 +1,5 @@
+# Ignore Electron binaries
+node_modules/
+testuebersicht-win32-x64/
+*.exe
+

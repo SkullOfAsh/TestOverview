@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testübersicht</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+    <h1>Testübersicht</h1>
+    <div id="mainMenu" style="display: block">
+        <button id="button1" class="button button1">Test hinzufügen</button>
+        <button id="button2" class="button button2">Tests ansehen</button>
+    </div>
+
+    <div id="addSubject" style="display:none">
+        <form id="subjectForm">
+            <input type="text" id="name" placeholder="Schulfach" name="name"><br>
+            <input type="number" id="numberSmallTests" placeholder="Kurztest Anzahl" name="numberSmallTests"></br>
+            <input type="number" id="numberBigTests" placeholder="Schulaufgabe Anzahl" name="numberBigTests"><br>
+            <input type="submit" id="submit" value="Speichern">
+            <button id="back">Zurück</button>
+        </form>
+    </div>
+
+    <div id="popup" class="popup" style="visibility: hidden" >
+        <div class="popup-content">
+            <h2>Speichern fehlgeschlagen!</h2>
+            <p>Der Wert darf nicht größer als 20 oder kleiner als 0 sein!</p>
+        </div>
+    </div>
+
+    <div id="popupEmpty" class="popupEmpty" style="visibility: hidden" >
+        <div class="popupEmpty-content">
+            <h2>Speichern fehlgeschlagen!</h2>
+            <p>Die Felder dürfen nicht leer sein!</p>
+        </div>
+    </div>
+
+    <div id="saveText" style="display:none">
+        <p>Das Fach wurde gespeichert!</p>
+    </div>
+
+    <div id="viewSubjects" style="display: none">
+        <button id="backView">Zurück</button>
+        <div>
+            <ul id="subject-container"></ul>
+        </div>
+        <div id="amountTotal"></div>
+    </div>
+
+</body>
+
+</html>

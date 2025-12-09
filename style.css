@@ -1,0 +1,448 @@
+body {
+    background-image: url('schoolBoard.jpg');
+    background-size: cover;
+    /* Damit das Bild den gesamten Bildschirm abdeckt /
+    background-repeat: no-repeat;
+    / Um Wiederholungen des Bildes zu vermeiden */
+    height: 100%;
+    margin: 0;
+    font-size: 25px;
+}
+
+h1 {
+    font-size: 60px;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    text-decoration: underline;
+    font-family: 'Shadows Into Light', cursive;
+}
+
+.button {
+    border: none;
+    color: white;
+    padding: 30px 50px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    position: absolute;
+}
+
+.button1 {
+    background-color: white;
+    color: black;
+    border: 2px solid #04AA6D;
+    top: 40%;
+    left: 30%;
+}
+
+.button1:hover {
+    background-color: #04AA6D;
+    color: white;
+}
+
+.button2 {
+    background-color: white;
+    color: black;
+    border: 2px solid #008CBA;
+    top: 40%;
+    left: 55%;
+}
+
+.button2:hover {
+    background-color: #008CBA;
+    color: white;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+
+#numberSmallTests,
+#numberBigTests {
+    width: 40px;
+}
+
+@media (min-width: 600px) {
+    form {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    label,
+    input {
+        margin-bottom: 0;
+    }
+}
+
+#subject-container {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    list-style: none;
+    padding: 0;
+}
+
+
+#subject-container li {
+    color: white; 
+    text-align: center;
+    font-family: 'Shadows Into Light', cursive; 
+    font-size: 40px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); 
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+
+.small-increase-btn, .small-decrease-btn, .big-increase-btn, .big-decrease-btn {
+    font-size: 30px;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+    border: 2px solid #333; 
+    font-family: 'Comic Sans MS', cursive; 
+    position: relative; 
+    cursor: pointer;
+}
+
+.small-increase-btn, .big-increase-btn {
+    background-color: #4CAF50; 
+    color: white;
+}
+
+.small-decrease-btn, .big-decrease-btn {
+    background-color: #FFEB3B; 
+    color: black;
+}
+
+.small-increase-btn:hover, .big-increase-btn:hover {
+    background-color: #45a049; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px); 
+}
+
+.small-decrease-btn:hover, .big-decrease-btn:hover {
+    background-color: #FFC107; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px); 
+}
+
+.small-increase-btn:active, .big-increase-btn:active,
+.small-decrease-btn:active, .big-decrease-btn:active {
+    transform: translateY(2px); 
+}
+
+.small-increase-btn::before, .big-increase-btn::before,
+.small-decrease-btn::before, .big-decrease-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120%; 
+    height: 120%;
+    background: rgba(255, 255, 255, 0.3); 
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0; 
+    transition: opacity 0.3s;
+}
+
+.small-increase-btn:hover::before, .big-increase-btn:hover::before,
+.small-decrease-btn:hover::before, .big-decrease-btn:hover::before {
+    opacity: 1; 
+}
+
+.edit-btn {
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: 2px solid #333;
+    font-family: 'Comic Sans MS', cursive;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    background-color: #45a049;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+.edit-btn:active {
+    transform: translateY(2px);
+}
+
+
+.remove-btn {
+    font-size: 40px;
+    border: none;
+    cursor: pointer;
+    background: none;
+    transition: transform 0.2s, color 0.2s; 
+}
+
+.remove-btn:hover {
+    transform: translateY(-3px);
+}
+
+#name {
+    width: 300px;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.3); 
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5); 
+}
+
+#numberSmallTests {
+    width: 230px;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+}
+
+#numberBigTests{
+    width: 230px;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+}
+
+#submit {
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: 2px solid #333;
+    font-family: 'Comic Sans MS', cursive;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+#submit:hover {
+    background-color: #2f8633;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+#back {
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: #d11616;
+    color: white;
+    border: 2px solid #333;
+    font-family: 'Comic Sans MS', cursive;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+    position: fixed; 
+    bottom: 20px;   
+    left: 20px;    
+    border: none; 
+    cursor: pointer; 
+}
+
+#back:hover {
+    background-color: #99100c;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+[id^="edit-name-"] {
+    width: 130px;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.3); 
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5); 
+}
+
+[id^="edit-small-"] {
+    width: 50px;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+}
+
+[id^="edit-big-"] {
+    width: 50px;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+}
+
+[id^="save-edit-"] {
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: 2px solid #333;
+    font-family: 'Comic Sans MS', cursive;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+/*#backView{
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: #d11616;
+    color: white;
+    border: 2px solid #333;
+    font-family: 'Comic Sans MS', cursive;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}*/
+
+
+#backView{
+    font-size: 30px;
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: #d11616;
+    color: white;
+    border: 2px solid #333;
+    font-family: 'Comic Sans MS', cursive;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+    position: fixed; 
+    bottom: 20px;   
+    left: 20px;    
+    border: none; 
+    cursor: pointer; 
+}
+
+#backView:hover {
+    background-color: #99100c;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+#amountTotal{
+    font-size: 40px;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    font-family: 'Shadows Into Light', cursive;
+    position: fixed; 
+    bottom: 20px;   
+    right: 20px;  
+
+}
+
+#saveText{
+    font-size: 70px;
+    text-align: center;
+    color: yellow;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    font-family: 'Shadows Into Light', cursive;
+    position: fixed; 
+    bottom: 25%;  
+    left: 50%; 
+    transform: translateX(-50%);
+}
+
+.popup {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    max-width: 80%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.popupEmpty {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.popupEmpty-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    max-width: 80%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
